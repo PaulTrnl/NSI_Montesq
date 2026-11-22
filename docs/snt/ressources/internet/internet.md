@@ -1479,7 +1479,8 @@ Chaque groupe doit réaliser un exposé oral sur le sujet qui lui a été attrib
 
 #### Pendant l'exposé
 - Chaque membre du groupe doit prendre la parole.
-- Ne pas lire intégralement les diapositives.
+- Ne pas lire intégralement les diapositives/ses notes.
+- Les notes sur le téléphone ne sont pas autorisées (les avoir sur une feuille).
 - Présenter les notions de manière claire et compréhensible.
 - Donner des exemples concrets pour illustrer les explications.
 

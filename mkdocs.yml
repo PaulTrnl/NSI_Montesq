@@ -117,7 +117,7 @@ nav:
             - Histoire de l'informatique : nsi/terminale/histoire.md
             - Structure de données : 
               - Structures linéaires : nsi/terminale/ressources/lineaires/lineaire.md
-              - Arbres : nsi/terminale/arbres.md
+              - Arbres : nsi/terminale/ressources/arbres/arbres.md
               - Graphes: nsi/terminale/graphes.md
             - Bases de données : 
               - BDD relationnelle : nsi/terminale/bdd.md
@@ -134,7 +134,7 @@ nav:
               - Paradigmes de programmation : nsi/terminale/ressources/paradigmes/paradigmes.md
               - Gestion des bugs : nsi/terminale/bugs.md
             - Algorithmique :
-              - Arbres binaires et ABR : nsi/terminale/abr.md
+              - Arbres binaires et ABR : nsi/terminale/ressources/arbres/arbres.md
               - Graphes : nsi/terminale/algo_graphes.md
               - Diviser pour régner : nsi/terminale/diviser.md
               - Programmation dynamique : nsi/terminale/prog_dyn.md

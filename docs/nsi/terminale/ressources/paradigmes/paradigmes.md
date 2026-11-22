@@ -1287,7 +1287,7 @@ Cette classe possède un unique attribut `tab_regions`. Il s'agit d'une liste Py
 ---
 
 
-[📥 Résumé de cours du thème 1 (PDF)](feuille_cours.pdf){ .md-button }
+
 
 ---
 

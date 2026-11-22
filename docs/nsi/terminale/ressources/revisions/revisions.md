@@ -11,14 +11,14 @@ Petit échauffement avant d'attaquer l'année !
 
     Les notions de programmation à maitriser pour aborder correctement cette année :
 
-    - [Bases de la programmation Python](bases_prog.md)
+    - Bases de la programmation Python :
 
         - Variables
         - Types de données
         - Fonctions
         - Boucles for / while
 
-    - [Types construits](types_construits.md)
+    - Types construits :
 
         - Listes
         - Dictionnaires
