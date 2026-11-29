@@ -118,7 +118,7 @@ nav:
             - Structure de données : 
               - Structures linéaires : nsi/terminale/ressources/lineaires/lineaire.md
               - Arbres : nsi/terminale/ressources/arbres/arbres.md
-              - Graphes: nsi/terminale/graphes.md
+              - Graphes: nsi/terminale/ressources/graphes/graphes.md
             - Bases de données : 
               - BDD relationnelle : nsi/terminale/bdd.md
               - Langage SQL : nsi/terminale/sql.md
@@ -135,7 +135,7 @@ nav:
               - Gestion des bugs : nsi/terminale/bugs.md
             - Algorithmique :
               - Arbres binaires et ABR : nsi/terminale/ressources/arbres/arbres.md
-              - Graphes : nsi/terminale/algo_graphes.md
+              - Graphes : nsi/terminale/ressources/graphes/graphes.md
               - Diviser pour régner : nsi/terminale/diviser.md
               - Programmation dynamique : nsi/terminale/prog_dyn.md
               - Recherche textuelle : nsi/terminale/recherche_txt.md
