@@ -322,6 +322,8 @@
 
     Le parcours en profondeur explore un voisin non encore visité aussi loin que possible avant de revenir en arrière pour explorer les autres voisins. Il peut être implémenté de manière récursive ou itérative. Dans la version itérative étudiée ici, on utilise la SDA **Pile**.
 
+    ![Mon super GIF animé](img/encore.gif){ width="300" }
+
     Le principe du parcours en profondeur va être le suivant :
 
     1. **Initialisation** : On commence par choisir un sommet de départ (le sommet initial) et on marque ce sommet comme visité.

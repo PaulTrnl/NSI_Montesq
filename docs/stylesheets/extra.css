@@ -1,27 +1,135 @@
+
 /* =========================
-   Palette SNT / NSI
+   PALETTE SNT / NSI
    ========================= */
 
-/* Cartes de l'accueil */
-.md-typeset .grid.cards > ul > li {
-    border-radius: 13px;
-    border: 1px solid #dbe4f0;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+
+
+/* =========================
+   MENU PRINCIPAL — ONGLET COLORÉS
+   ========================= */
+
+   .md-tabs {
+    position: relative;
+    background: #171b22;
+    padding: 0.7rem 0 4px !important;
+    overflow: visible;
 }
 
-.md-typeset .grid.cards > ul > li:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 20px rgba(15, 42, 77, 0.12);
+/* Liste des onglets */
+.md-tabs__list {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.55rem;
+    padding: 0 1.5rem !important;
+    margin: 0 !important;
+}
+
+/* Éléments */
+.md-tabs__item {
+    margin: 0 !important;
+}
+
+/* Boutons : on conserve leur forme naturelle */
+.md-tabs__link {
+    display: block;
+    min-height: 0 !important;
+    padding: 1rem 1.5rem 1.1rem !important;
+    margin: 0 !important;
+
+    border-top: 5px solid var(--tab-color);
+    border-radius: 1.1rem 1.1rem 0 0;
+
+    background: var(--tab-background);
+    color: #f2f2f2 !important;
+
+    font-size: 0.95rem;
+    font-weight: 650;
+    line-height: 1.4;
+    text-align: center;
+    opacity: 1;
+
+    transition:
+        transform 0.2s ease,
+        background-color 0.2s ease;
+}
+
+/* Couleurs */
+
+/* Accueil */
+.md-tabs__item:nth-child(1) {
+    --tab-color: #326fd3;
+    --tab-background: #263d68;
+}
+
+/* SNT */
+.md-tabs__item:nth-child(2) {
+    --tab-color: #e34b35;
+    --tab-background: #392326;
+}
+
+/* Première NSI */
+.md-tabs__item:nth-child(3) {
+    --tab-color: #0c9b8b;
+    --tab-background: #1c3736;
+}
+
+/* Terminale NSI */
+.md-tabs__item:nth-child(4) {
+    --tab-color: #d88900;
+    --tab-background: #3b3020;
+}
+
+/* Outils / Liens utiles */
+.md-tabs__item:nth-child(5) {
+    --tab-color: #c83d83;
+    --tab-background: #3b2637;
+}
+
+/* Onglet actif */
+.md-tabs__item--active .md-tabs__link,
+.md-tabs__link--active {
+    background: var(--tab-color);
+    color: white !important;
+}
+
+/* Survol */
+.md-tabs__item:hover .md-tabs__link {
+    background: var(--tab-color);
+    color: white !important;
+    transform: translateY(-6px);
+}
+
+/* Barre bleue */
+.md-tabs::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #326fd3;
+    z-index: 2;
+    pointer-events: none;
 }
 
 
-/* Barre supérieure */
+
+
+/* =========================
+   BARRE SUPÉRIEURE
+   ========================= */
+
 .md-header {
     background: #0f2a4d;
 }
 
 
-/* Titres */
+/* =========================
+   TITRES
+   ========================= */
+
 .md-typeset h1 {
     color: #4f78ad;
     font-size: 1.8rem;
@@ -40,7 +148,6 @@
 }
 
 @media print {
-
     .md-typeset h1 {
         font-size: 1.6rem;
     }
@@ -52,11 +159,13 @@
     .md-typeset h3 {
         font-size: 0.8rem;
     }
-
 }
 
 
-/* Boutons */
+/* =========================
+   BOUTONS
+   ========================= */
+
 .md-button {
     border-radius: 10px;
     background-color: #1769aa;
@@ -81,24 +190,41 @@
 }
 
 
+/* =========================
+   GRILLE ET CARTES
+   ========================= */
+
 /* Grille personnalisée */
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: 1rem;
 }
 
+/* Cartes de l'accueil */
+.md-typeset .grid.cards > ul > li {
+    border-radius: 13px;
+    border: 1px solid #dbe4f0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(15, 42, 77, 0.12);
+}
 
 /* Anciennes cartes HTML */
 .card {
     padding: 1rem;
     border-radius: 12px;
     border: 1px solid #dbe4f0;
-    
 }
 
 
-/* Couleur de la barre latérale */
+/* =========================
+   MENU LATÉRAL
+   ========================= */
+
 .md-sidebar {
     background-color: transparent;
 }
@@ -118,6 +244,19 @@
 .md-nav__link:hover {
     color: #1e7fcf;
 }
+
+/* Titres du menu latéral droit */
+.md-sidebar--secondary .md-nav__list > .md-nav__item > .md-nav__link {
+    font-weight: 700;
+    color: #1e7fcf;
+    padding-top: 0.7rem;
+    padding-bottom: 0.5rem;
+}
+
+
+/* =========================
+   BOUTONS DE NAVIGATION
+   ========================= */
 
 .navigation-page {
     position: fixed;
@@ -150,14 +289,10 @@
     transform: scale(1.1);
 }
 
-.md-sidebar--secondary .md-nav__list > .md-nav__item > .md-nav__link {
-    font-weight: 700;
-    color: #1e7fcf;
-    padding-top: 0.7rem;
-    padding-bottom: 0.5rem;
-}
 
-/* Activités */
+/* =========================
+   ACTIVITÉS
+   ========================= */
 
 .md-typeset .admonition.activity,
 .md-typeset details.activity {
@@ -172,6 +307,29 @@
 .md-typeset .admonition.activity > .admonition-title::before,
 .md-typeset details.activity > summary::before {
     background-color: #e0a800;
+
     -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 5h16v11H4V5z'/%3E%3C/svg%3E");
+
     mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 5h16v11H4V5z'/%3E%3C/svg%3E");
+}
+
+
+
+/* =========================
+   FOND DE LA BARRE DE MENU
+   ========================= */
+
+/* Mode sombre */
+[data-md-color-scheme="slate"] .md-tabs {
+    background: #171b22;
+}
+
+/* Mode clair */
+[data-md-color-scheme="default"] .md-tabs {
+    background: #ffffff;
+}
+
+/* Trait inférieur en mode clair */
+[data-md-color-scheme="default"] .md-tabs::after {
+    background: #326fd3;
 }
