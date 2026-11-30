@@ -87,7 +87,7 @@
 
 
 !!! question "Exercice 3 — 4 mariages pour un peu de miel"
-    **1.** On imagine que dans un mariage (celui de Sophie et Dylan), un groupe de personnes est venu sans y être invité pour dévaliser le buffet. On souhaite donc identifier ce groupe d'inconnus, pour cela, représenter la situation à l'aide d'un graphe. \
+    **1.** On imagine que dans un mariage (celui de Sophie et Dylan), un groupe de personnes est venu sans y être invité pour dévaliser le buffet. On souhaite donc identifier ce groupe d'inconnus, pour cela, représenter la situation à l'aide d'un graphe. 
         
     On sait que :
 
@@ -105,7 +105,7 @@
 
     **2.** S'agit-il d'un graphe orienté ou non orienté ? Justifier.
 
-    **3.** Désormais, on imagine que Dylan connaît Harry. Quelle conséquence cela peut-t-il avoir sur notre graphe ?
+    **3.** Désormais, on imagine que Dylan connaît Henri. Quelle conséquence cela peut-t-il avoir sur notre graphe ?
 
 
 !!! question "Exercice 4 — Un bulbi-graphe sauvage apparaît"
@@ -307,9 +307,9 @@
 
     **4.** Écrire une fonction `est_voisin_matrice` prenant en paramètre une matrice d'adjacence et deux sommets, renvoyant `True` si les deux sommets sont voisins, `False` sinon. Donner la complexité de cette fonction.
 
-    **5.** Écrire une fonction `tout_voisin_liste` prenant en paramètre une liste d'adjacence et un sommet, renvoyant la liste de tous ses voisins. Donner la complexité de cette fonction.
+    **5.** Écrire une fonction `tous_voisins_liste` prenant en paramètre une liste d'adjacence et un sommet, renvoyant la liste de tous ses voisins. Donner la complexité de cette fonction.
 
-    **6.** Écrire une fonction `tout_voisin_matrice` prenant en paramètre une matrice d'adjacence et un sommet, renvoyant la liste de tous ses voisins. Donner la complexité de cette fonction.
+    **6.** Écrire une fonction `tous_voisins_matrice` prenant en paramètre une matrice d'adjacence et un sommet, renvoyant la liste de tous ses voisins. Donner la complexité de cette fonction.
 
     **7.** À partir des complexités précédentes, que peut-on conclure ?
 
