@@ -85,21 +85,32 @@ class ABR:
         return 0 if self.racine is None else self.racine.taille_rec()
 
     def profondeur(self, valeur):
-        if self.racine is None:
+        """Renvoie la profondeur d'une valeur présente dans l'arbre."""
+        if self.rechercher(valeur) == False :
             print("Erreur : l'arbre est vide ou la valeur est absente.")
             return None
-        resultat = self.racine.profondeur_rec(valeur)
-        if resultat is None:
-            print("Erreur : cette valeur est absente de l'arbre.")
-        return resultat
+        return self.racine.profondeur_rec(valeur)
 
     def hauteur(self):
         return -1 if self.racine is None else self.racine.hauteur_rec()
 
     def parcours_largeur(self):
         """Renvoie les valeurs des nœuds dans l'ordre du parcours en largeur."""
-        ...
-        # à compléter
+        ordre = []
+        file = File()
+        if self.est_vide():
+            print("Erreur : l'arbre est vide.")
+            return ordre
+        file.enfiler(self.racine)
+        while not file.est_vide():
+            val = file.defiler()
+            ordre.append(val.valeur)
+            if val.enfant_gauche != None :
+                file.enfiler(val.enfant_gauche)
+            if val.enfant_droit != None :
+                file.enfiler(val.enfant_droit)
+        return ordre
+        
         
         
         
