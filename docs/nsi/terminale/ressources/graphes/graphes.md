@@ -297,6 +297,10 @@
     plt.show()
     ```
 
+    <a href="../fichiers/activite1.py" download>📥 Télécharger le fichier élève de l'activité</a>
+
+   
+
     Pour avoir un graphe orienté, il suffit de remplacer `nx.Graph` par `nx.DiGraph`.
 
     **1.** Créer un graphe connexe au choix à 5 sommets.
@@ -415,6 +419,8 @@
 
     L'objectif de cet exercice est de comprendre les algorithmes de parcours en profondeur et en largeur dans un graphe en utilisant la programmation orientée objet. Vous devrez créer une classe pour représenter un graphe, puis implémenter les méthodes nécessaires pour effectuer les parcours DFS et BFS.
 
+    <a href="../fichiers/activite2.py" download>📥 Télécharger le fichier élève de l'activité</a>
+
     **1. Représentation d'un graphe**
 
     Vous devez d'abord implémenter une classe `Graphe`, qui permettra de stocker un graphe sous forme de liste d'adjacence. Cette classe devra contenir :
@@ -443,6 +449,8 @@
 !!! activity "Activité 3 — Implémentation Python : détection de cycles (POO)"
 
     L'objectif de cette partie de l'exercice est d'ajouter une méthode à la classe `Graphe` qui permet de détecter la présence d'un cycle dans un graphe. Nous allons implémenter une méthode qui utilise les parcours en profondeur (DFS) pour détecter un cycle.
+
+    <a href="../fichiers/activite3.py" download>📥 Télécharger le fichier élève de l'activité</a>
 
     **Détection d'un cycle dans un graphe**
 

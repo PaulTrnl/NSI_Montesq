@@ -332,5 +332,9 @@
     **3.** Compléter la méthode `parcours_suffixe` de la classe `ABR`. Elle appellera une méthode récursive `suffixe_rec` de la classe `Noeud` et renverra la liste des valeurs des nœuds parcourus, dans l'ordre suffixe.
 
 
+    ??? success "Correction"
+        [📥 Télécharger la correction de l'activité](parcours_profondeur.py)
+
+
 
 
