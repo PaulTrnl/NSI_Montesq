@@ -1502,4 +1502,650 @@
         reponse: "Non"
     }
 
+
+    /* =====================================================
+       RÉCURSIVITÉ — QUESTIONS COMPLÉMENTAIRES
+       ===================================================== */
+
+    {
+        theme: "Récursivité",
+        question: "Dans une fonction récursive, à quoi sert le cas récursif ?",
+        reponse: "À réduire le problème en un ou plusieurs problèmes plus petits du même type"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "À quoi sert le cas de base dans une fonction récursive ?",
+        reponse: "À arrêter les appels récursifs et fournir directement un résultat"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Dans une récursion correcte, que doit-il arriver à chaque appel récursif pour garantir l'arrêt ?",
+        reponse: "Le problème doit se rapprocher d'un cas de base"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Que renvoie cette fonction : def f(n): return 1 if n == 0 else n * f(n-1) ; f(4) ?",
+        reponse: "24"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Que renvoie une fonction récursive qui calcule la somme de 1 à n pour n = 4 ?",
+        reponse: "10"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Combien d'appels à f sont effectués, cas de base compris, par f(3) si f(n) appelle f(n-1) jusqu'à 0 ?",
+        reponse: "4 appels : f(3), f(2), f(1) et f(0)"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Dans quel ordre les résultats sont-ils généralement renvoyés lors du dépilement des appels récursifs ?",
+        reponse: "Du dernier appel effectué vers le premier appel"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Que contient la pile d'appels pendant l'exécution d'une fonction récursive ?",
+        reponse: "Les informations nécessaires pour reprendre chaque appel, notamment ses paramètres et variables locales"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Qu'appelle-t-on la profondeur de récursion ?",
+        reponse: "Le nombre maximal d'appels récursifs simultanément présents dans la pile"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Quelle erreur Python peut apparaître lorsque la profondeur maximale de récursion est dépassée ?",
+        reponse: "RecursionError"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Une fonction récursive terminale effectue-t-elle encore un calcul après le retour de son appel récursif ?",
+        reponse: "Non, l'appel récursif constitue sa dernière opération"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "La récursivité terminale est-elle automatiquement optimisée par Python ?",
+        reponse: "Non"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Quel est le principal risque d'une fonction récursive qui ne modifie pas son paramètre vers le cas de base ?",
+        reponse: "Elle peut provoquer une récursion infinie"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "La suite de Fibonacci peut-elle être définie par récurrence ?",
+        reponse: "Oui, avec deux cas initiaux et une relation faisant intervenir les deux termes précédents"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Quels sont les deux premiers termes usuels de la suite de Fibonacci avec F(0) = 0 ?",
+        reponse: "F(0) = 0 et F(1) = 1"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Avec F(0) = 0 et F(1) = 1, que vaut F(6) ?",
+        reponse: "8"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Pourquoi l'implémentation récursive naïve de Fibonacci est-elle peu efficace ?",
+        reponse: "Parce qu'elle recalcule plusieurs fois les mêmes termes"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Comment peut-on éviter les recalculs dans une fonction récursive de Fibonacci ?",
+        reponse: "En mémorisant les résultats déjà calculés, par exemple avec la mémoïsation"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Qu'est-ce que la mémoïsation ?",
+        reponse: "Une technique qui mémorise les résultats d'appels pour éviter de refaire les mêmes calculs"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Une fonction récursive peut-elle résoudre un problème en divisant les données en deux sous-problèmes ?",
+        reponse: "Oui, c'est notamment le principe de certains algorithmes diviser pour régner"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Quelle différence y a-t-il entre récursivité directe et récursivité indirecte ?",
+        reponse: "En récursivité directe, une fonction s'appelle elle-même ; en récursivité indirecte, plusieurs fonctions s'appellent en cycle"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Pour parcourir récursivement une liste, quel cas de base peut-on utiliser ?",
+        reponse: "Le cas où la liste est vide"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Dans une fonction récursive qui traite une liste, pourquoi peut-on utiliser la liste privée de son premier élément ?",
+        reponse: "Pour traiter un sous-problème plus petit"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Une fonction récursive peut-elle renvoyer le résultat d'un appel récursif ?",
+        reponse: "Oui"
+    },
+
+    {
+        theme: "Récursivité",
+        question: "Pourquoi faut-il vérifier les cas limites lors de l'écriture d'une fonction récursive ?",
+        reponse: "Pour garantir un résultat correct et éviter les appels qui ne terminent pas"
+    },
+
+
+    /* =====================================================
+       ARBRES — QUESTIONS COMPLÉMENTAIRES
+       ===================================================== */
+
+    {
+        theme: "Arbres",
+        question: "Qu'est-ce qu'un arbre en informatique ?",
+        reponse: "Une structure de données hiérarchique composée de nœuds reliés par des arêtes"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Comment appelle-t-on le premier nœud d'un arbre ?",
+        reponse: "La racine"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Comment appelle-t-on un nœud qui n'a pas de parent ?",
+        reponse: "La racine"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Comment appelle-t-on les nœuds directement issus d'un même nœud ?",
+        reponse: "Ses fils, ou ses enfants"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Comment appelle-t-on le nœud dont provient un autre nœud ?",
+        reponse: "Son parent"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Comment appelle-t-on un nœud qui ne possède aucun enfant ?",
+        reponse: "Une feuille"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Qu'est-ce que la profondeur d'un nœud dans un arbre ?",
+        reponse: "Le nombre d'arêtes entre la racine et ce nœud"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Quelle est la profondeur de la racine ?",
+        reponse: "0"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Qu'appelle-t-on la hauteur d'un arbre, si la hauteur est comptée en nombre d'arêtes ?",
+        reponse: "La profondeur maximale de ses feuilles"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Combien de parents possède chaque nœud d'un arbre, à l'exception de la racine ?",
+        reponse: "Un seul"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Un arbre non vide possède-t-il nécessairement une racine ?",
+        reponse: "Oui"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Dans un arbre, peut-il exister un cycle ?",
+        reponse: "Non"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Combien d'arêtes possède un arbre comportant n sommets ?",
+        reponse: "n - 1 arêtes"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Qu'est-ce qu'un arbre binaire ?",
+        reponse: "Un arbre dans lequel chaque nœud possède au plus deux enfants"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Comment nomme-t-on les deux enfants possibles d'un nœud dans un arbre binaire ?",
+        reponse: "Le fils gauche et le fils droit"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Un nœud d'un arbre binaire peut-il n'avoir qu'un seul enfant ?",
+        reponse: "Oui"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Qu'est-ce qu'un arbre binaire de recherche ?",
+        reponse: "Un arbre binaire organisé pour faciliter la recherche : les valeurs du sous-arbre gauche sont inférieures à la valeur du nœud et celles du sous-arbre droit sont supérieures, selon la convention choisie"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Dans un arbre binaire de recherche, où cherche-t-on une valeur inférieure à celle de la racine ?",
+        reponse: "Dans le sous-arbre gauche"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Dans un arbre binaire de recherche, où cherche-t-on une valeur supérieure à celle de la racine ?",
+        reponse: "Dans le sous-arbre droit"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Quel est le parcours d'un arbre binaire qui visite le nœud, puis le sous-arbre gauche, puis le sous-arbre droit ?",
+        reponse: "Le parcours préfixe"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Quel est le parcours d'un arbre binaire qui visite le sous-arbre gauche, puis le nœud, puis le sous-arbre droit ?",
+        reponse: "Le parcours infixe"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Quel est le parcours d'un arbre binaire qui visite le sous-arbre gauche, puis le sous-arbre droit, puis le nœud ?",
+        reponse: "Le parcours postfixe"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Quel ordre de visite donne les valeurs triées dans un arbre binaire de recherche ?",
+        reponse: "Le parcours infixe"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Quel type de parcours visite les nœuds niveau par niveau ?",
+        reponse: "Le parcours en largeur"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Quelle structure de données utilise-t-on généralement pour parcourir un arbre en largeur ?",
+        reponse: "Une file"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Quelle structure de données est utilisée implicitement par un parcours récursif en profondeur ?",
+        reponse: "La pile d'appels"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Quel est le nombre maximal de nœuds au niveau d'indice k dans un arbre binaire, avec la racine au niveau 0 ?",
+        reponse: "2^k"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Quelle est la hauteur minimale possible d'un arbre binaire contenant n nœuds ?",
+        reponse: "Elle est de l'ordre de log₂(n) lorsque l'arbre est équilibré"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Pourquoi un arbre binaire de recherche déséquilibré peut-il être moins efficace ?",
+        reponse: "Parce que sa hauteur peut devenir proche de n et les recherches peuvent alors prendre un temps linéaire"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Quelle est la complexité moyenne d'une recherche dans un arbre binaire de recherche équilibré ?",
+        reponse: "O(log n)"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Quelle est la complexité dans le pire des cas d'une recherche dans un arbre binaire de recherche dégénéré ?",
+        reponse: "O(n)"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Comment peut-on représenter simplement un arbre binaire en Python ?",
+        reponse: "Avec des objets ou des dictionnaires contenant une valeur et des références vers les sous-arbres gauche et droit"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Un sous-arbre possède-t-il lui-même une structure d'arbre ?",
+        reponse: "Oui"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Pourquoi les arbres se prêtent-ils bien à la récursivité ?",
+        reponse: "Parce que chaque sous-arbre est lui-même un arbre"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Dans un arbre, comment appelle-t-on le chemin entre la racine et un nœud ?",
+        reponse: "Le chemin de la racine à ce nœud"
+    },
+
+    {
+        theme: "Arbres",
+        question: "Un arbre comportant un seul nœud a-t-il une hauteur de 0 si l'on compte les arêtes ?",
+        reponse: "Oui"
+    },
+
+
+    /* =====================================================
+       GRAPHES — QUESTIONS COMPLÉMENTAIRES
+       ===================================================== */
+
+    {
+        theme: "Graphes",
+        question: "Qu'est-ce qu'un graphe connexe ?",
+        reponse: "Un graphe non orienté dans lequel il existe un chemin entre chaque paire de sommets"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Qu'est-ce qu'un chemin dans un graphe ?",
+        reponse: "Une succession de sommets reliés par des arêtes ou des arcs"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Comment appelle-t-on un chemin qui commence et se termine au même sommet ?",
+        reponse: "Un cycle"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Dans un graphe orienté, comment appelle-t-on le nombre d'arcs qui partent d'un sommet ?",
+        reponse: "Le degré sortant"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Dans un graphe orienté, comment appelle-t-on le nombre d'arcs qui arrivent à un sommet ?",
+        reponse: "Le degré entrant"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Dans un graphe non orienté, combien de fois chaque arête est-elle comptée dans la somme des degrés ?",
+        reponse: "Deux fois"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Quelle relation relie la somme des degrés et le nombre d'arêtes d'un graphe non orienté ?",
+        reponse: "La somme des degrés vaut deux fois le nombre d'arêtes"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Qu'est-ce qu'un graphe complet non orienté ?",
+        reponse: "Un graphe dans lequel chaque paire de sommets distincts est reliée par une arête"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Combien d'arêtes possède un graphe complet non orienté à n sommets ?",
+        reponse: "n(n - 1) / 2"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Qu'est-ce qu'un graphe connexe orienté au sens fort ?",
+        reponse: "Un graphe dans lequel chaque sommet est accessible depuis chaque autre sommet en suivant le sens des arcs"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Qu'est-ce qu'un graphe pondéré ?",
+        reponse: "Un graphe dont les arêtes ou les arcs portent une valeur appelée poids"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Dans un graphe pondéré, que peut représenter le poids d'une arête ?",
+        reponse: "Une distance, une durée, un coût ou une capacité"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Qu'est-ce qu'un graphe non pondéré ?",
+        reponse: "Un graphe dont les arêtes ne portent pas de poids"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Dans une matrice d'adjacence, que représente généralement la valeur située à la ligne i et à la colonne j ?",
+        reponse: "La présence ou le poids d'une liaison allant du sommet i au sommet j"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Quelle propriété possède la matrice d'adjacence d'un graphe non orienté simple ?",
+        reponse: "Elle est symétrique"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Dans une liste d'adjacence, que contient l'entrée associée à un sommet ?",
+        reponse: "La liste de ses voisins"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Quelle représentation est souvent plus économe en mémoire pour un graphe peu dense ?",
+        reponse: "La liste d'adjacence"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Quelle est la taille d'une matrice d'adjacence pour un graphe à n sommets ?",
+        reponse: "n × n, soit O(n²) cases"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Quelle structure de données utilise-t-on pour un parcours en largeur (BFS) ?",
+        reponse: "Une file"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Quelle structure de données utilise-t-on pour un parcours en profondeur (DFS) ?",
+        reponse: "Une pile, explicite ou la pile d'appels récursifs"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Que signifie l'abréviation BFS ?",
+        reponse: "Breadth-First Search, ou parcours en largeur"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Que signifie l'abréviation DFS ?",
+        reponse: "Depth-First Search, ou parcours en profondeur"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Dans un graphe non pondéré, quel parcours permet de trouver un plus court chemin en nombre d'arêtes depuis un sommet de départ ?",
+        reponse: "Le parcours en largeur (BFS)"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Pourquoi marque-t-on les sommets déjà visités lors d'un parcours de graphe ?",
+        reponse: "Pour éviter de les traiter plusieurs fois et de boucler indéfiniment en présence de cycles"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Lors d'un parcours en largeur, quand ajoute-t-on généralement un voisin à la file ?",
+        reponse: "Lorsqu'on le découvre pour la première fois"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Un parcours en profondeur peut-il être écrit de manière récursive ?",
+        reponse: "Oui"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Quelle est la complexité d'un parcours en largeur avec une liste d'adjacence ?",
+        reponse: "O(S + A), où S est le nombre de sommets et A le nombre d'arêtes ou d'arcs"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Quelle est la complexité d'un parcours en profondeur avec une liste d'adjacence ?",
+        reponse: "O(S + A), où S est le nombre de sommets et A le nombre d'arêtes ou d'arcs"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Que recherche l'algorithme de Dijkstra ?",
+        reponse: "Les plus courts chemins depuis un sommet de départ dans un graphe à poids non négatifs"
+    },
+
+    {
+        theme: "Graphes",
+        question: "L'algorithme de Dijkstra fonctionne-t-il correctement avec des poids négatifs ?",
+        reponse: "Non, il nécessite des poids non négatifs"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Dans Dijkstra, quelle valeur attribue-t-on initialement aux sommets autres que le départ ?",
+        reponse: "L'infini"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Dans Dijkstra, que fait-on lorsqu'on trouve un chemin moins coûteux vers un voisin ?",
+        reponse: "On met à jour sa distance et son prédécesseur"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Dans un graphe non pondéré, quel est le poids de chaque arête si l'on compte le nombre de liens parcourus ?",
+        reponse: "1"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Un graphe peut-il être utilisé pour représenter un réseau routier ?",
+        reponse: "Oui, les intersections peuvent être des sommets et les routes des arêtes ou des arcs"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Dans un réseau routier orienté, que peut représenter le sens d'un arc ?",
+        reponse: "Le sens autorisé de circulation"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Un arbre est-il un cas particulier de graphe ?",
+        reponse: "Oui, c'est un graphe connexe et sans cycle"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Un graphe non connexe peut-il être composé de plusieurs composantes connexes ?",
+        reponse: "Oui"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Comment appelle-t-on une partie connexe maximale d'un graphe non orienté ?",
+        reponse: "Une composante connexe"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Qu'est-ce qu'un graphe acyclique ?",
+        reponse: "Un graphe qui ne contient aucun cycle"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Qu'est-ce qu'un graphe orienté acyclique, souvent abrégé DAG ?",
+        reponse: "Un graphe orienté qui ne contient aucun cycle"
+    },
+
+    {
+        theme: "Graphes",
+        question: "À quoi peut servir un graphe orienté acyclique ?",
+        reponse: "À représenter des dépendances ou un ordre de réalisation de tâches"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Dans un graphe, deux sommets adjacents sont-ils directement reliés ?",
+        reponse: "Oui"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Un sommet isolé possède-t-il des voisins ?",
+        reponse: "Non, son degré est nul dans un graphe non orienté"
+    },
+
+    {
+        theme: "Graphes",
+        question: "Quelle différence essentielle existe entre un chemin et un plus court chemin ?",
+        reponse: "Un plus court chemin minimise le nombre d'arêtes ou le coût total selon le critère choisi"
+    }
+
+
 ];
