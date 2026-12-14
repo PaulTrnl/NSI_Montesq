@@ -1500,7 +1500,7 @@
         theme: "Récursivité",
         question: "Une récursion est-elle toujours plus efficace qu'une boucle ?",
         reponse: "Non"
-    }
+    },
 
 
     /* =====================================================

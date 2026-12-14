@@ -52,6 +52,12 @@
     },
 
     {
+        nom: "Arbres",
+        emoji: "🌳",
+        couleur: "#92400e"
+    },
+
+    {
         nom: "Paradigmes de programmation",
         emoji: "🧩",
         couleur: "#ca8a04"
