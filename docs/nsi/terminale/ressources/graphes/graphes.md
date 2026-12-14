@@ -445,6 +445,9 @@
     - Cette méthode doit utiliser une file pour gérer les sommets à visiter ;
     - Elle doit renvoyer l'ordre dans lequel les sommets sont visités.
 
+    ??? success "Correction"
+        <a href="../fichiers/corrige_activite2.py" download>📥 Télécharger la correction de l'activité</a>
+
 
 !!! activity "Activité 3 — Implémentation Python : détection de cycles (POO)"
 

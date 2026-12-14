@@ -126,7 +126,7 @@ nav:
               - Système sur puce : nsi/terminale/embarque.md
               - Processus : nsi/terminale/processus.md
               - Routage : nsi/terminale/ressources/routage/routage.md
-              - Sécurisation des communications : nsi/terminale/secu.md
+              - Sécurisation des communications : nsi/terminale/ressources/securisation/securisation.md
             - Langages et programmation :
               - Calculabilité, décidabilité : nsi/terminale/calculabilite.md
               - Récursivité : nsi/terminale/ressources/recursivite/recursivite.md
